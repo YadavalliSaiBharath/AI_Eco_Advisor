@@ -1,0 +1,26 @@
+# Core dependencies (built into Python 3.6+)
+# sqlite3 - Database storage
+# json - Data serialization
+# datetime - Date/time handling
+# collections - Data structures
+# math - Mathematical operations
+# random - Random selections
+# os - Operating system interface
+# typing - Type hints
+
+# Optional enhancements (install for better experience)
+rich>=13.0.0          # Beautiful terminal output
+matplotlib>=3.5.0     # Data visualization charts
+seaborn>=0.11.0       # Statistical visualization
+pandas>=1.5.0         # Data analysis
+plotly>=5.0.0         # Interactive web charts
+flask>=2.0.0          # Web interface (optional)
+streamlit>=1.0.0      # Easy web dashboard
+
+# For development
+pytest>=7.0.0         # Testing framework
+black>=22.0.0         # Code formatting
+flake8>=5.0.0        # Linting
+
+
+
